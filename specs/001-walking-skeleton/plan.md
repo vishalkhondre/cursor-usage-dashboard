@@ -22,13 +22,13 @@ The dataset shape is decided here so features 2 to 4 reuse it unchanged: one rec
 
 **Storage**: None. One bundled JSON file, `src/data/sample-usage.json`, imported at build time. Nothing is stored or uploaded.
 
-**Testing**: Vitest (node environment) for unit tests, including rendering the page to a string with `react-dom/server` so no DOM library is needed. One Playwright end-to-end test (Chromium only) against the production build served by `vite preview`.
+**Testing**: Vitest (node environment) for unit tests, including rendering the page to a string with `react-dom/server` so no DOM library is needed. One Playwright end-to-end test (Chromium only, 360 px wide viewport) against the production build served by `vite preview`; it also carries the load-time, no-horizontal-scroll and accessibility-tree checks described under Verification.
 
 **Target Platform**: Current desktop and phone browsers, served as static files from GitHub Pages.
 
 **Project Type**: Static single-page web app, no backend.
 
-**Performance Goals**: SC-001 (content visible within 3 seconds on broadband). The production bundle is expected to be well under 150 kB gzipped including the dataset; no code splitting or lazy loading.
+**Performance Goals**: SC-001 (content visible within 3 seconds on broadband), verified by a throttled load in the end-to-end test (see Verification). The production bundle is expected to be well under 150 kB gzipped including the dataset; no code splitting or lazy loading.
 
 **Constraints**: No network call at runtime beyond loading the site's own static files (FR-003). Served under a sub-path of the Pages host (see Base path). Nothing in the page may depend on colour alone (FR-010).
 
@@ -54,7 +54,7 @@ Decision: set it once, as a constant, in `vite.config.ts` (`base: '/cursor-usage
 |-----------|-------|--------|
 | I. Spec before code, human approval | This PR is the plan stage only; no implementation code. `tasks.md` follows after approval. | Pass |
 | II. Vertical slices reaching the deployed site | The slice is data to tile to deployed page; the workflow in this plan publishes it. | Pass |
-| III. Tests required and honestly reported | Vitest unit tests for the count, date-range formatting, dataset invariants and page rendering; one Playwright end-to-end test; CI runs both. The PR for implementation must state which were run. | Pass |
+| III. Tests required and honestly reported | Vitest unit tests for the count, date-range formatting, dataset invariants and page rendering; one Playwright end-to-end test covering SC-001, SC-005 and the FR-010 checks that can be automated (see Verification, which also lists what is not proven); CI runs both. The PR for implementation must state which were run. | Pass |
 | IV. Public-repository safety | Dataset has no emails (field omitted on purpose), names are "Sample user NN", no real usage. Workflow uses only the built-in `GITHUB_TOKEN` with least-privilege permissions; no secrets. | Pass |
 | V. Simplicity | Stack as constitution; two runtime and six development dependencies, each justified; Ponytail applied (no plugin, no `@types/node`, no DOM test library, hardcoded base path). | Pass |
 | VI. Accessibility and clarity | No charts in this feature. The value shows its unit ("users"), the tile states its date range, real text only, no colour-only meaning, no interactive controls. | Pass |
@@ -105,6 +105,18 @@ vite.config.ts                  # base path and Vitest include pattern
 ```
 
 **Structure Decision**: Single project at the repository root; no `backend/`, no `packages/`. `src/usage.ts` holds the only logic (count and range label) so it is unit-testable without a browser. The generator script is kept so the dataset invariants (12 people, 2 inactive, one spend-only day) are reproducible; it is run by hand, never in CI.
+
+## Verification of SC-001, SC-005 and FR-010
+
+All three are checked by the one Playwright test, `e2e/dashboard.spec.ts`, plus unit tests and one manual check. No new dependency: everything below uses Playwright's built-in API (`@playwright/test` is already in the plan). The test is a single test run in Chromium against the production build (`vite preview`, same base path as the deployed site) in a **360 x 740 viewport**, the narrowest case in the spec. It is one test, as the constitution requires, with several assertions.
+
+| Requirement | What the check does | What it proves | What it does not prove |
+|-------------|--------------------|----------------|------------------------|
+| **SC-001**: content within 3 seconds on typical broadband | Before navigating, the test opens a Chromium DevTools session through Playwright (`context.newCDPSession`) and throttles the network to about 5 Mbit/s down with 40 ms latency, a stand-in for typical broadband. It then loads the page and asserts that the heading and the tile value are visible within 3000 ms of the start of navigation. | The built artifact (bundle size, number of requests, no blocking step) shows the full content in under 3 seconds on that throttled link. A bundle that grew too large or gained a blocking request would fail it. | Real network speed, the GitHub Pages server's own response time, a cold cache in another region, slow phones or other browsers. The throttle values are our assumption of "typical broadband", not a measurement. The deployed site is checked once by hand (quickstart, step 3). Timing on a shared CI runner can vary, so the limit is the spec's 3000 ms with no tighter margin, and CI sets Playwright `retries: 1`, so one flaky timing run does not fail the build. |
+| **SC-005**: readable at 360 px wide, no horizontal scrolling | The viewport is 360 px wide. The test asserts `document.documentElement.scrollWidth <= clientWidth` (no sideways scroll) and that the bounding boxes of the heading, the `Sample data` label, the tile, the value and the range all lie within x = 0 to 360. | At 360 px in Chromium the page does not overflow sideways and none of the key elements is pushed or clipped outside the viewport. | Other widths, other browsers or real phones, user font-size or zoom settings, and whether text is comfortably readable (size and spacing are a design choice checked by eye in the quickstart). |
+| **FR-010**: text, not colour alone, readable by assistive technology | Assertions use role and visible text, never CSS classes or test ids: `getByRole('heading', { level: 1, name: 'Cursor usage dashboard' })`, `getByRole('region', { name: 'Active users' })`, and `toHaveText` / `toBeVisible` for `10`, `users`, `1 Nov 2026 – 30 Nov 2026` and `Sample data`. The tab title is asserted with `toHaveTitle`. It also asserts that the page has no interactive elements (`a, button, input, select, textarea, [tabindex]` count is 0). | The title, tile label, value, unit, range and `Sample data` label are real text, exposed in the browser's accessibility tree under the expected roles and names, and visible. With no interactive element there is nothing a keyboard user cannot reach. Because the facts are found as text, they do not depend on colour. | That a screen reader reads the page well in practice, that colour contrast meets 4.5:1 (no contrast tool is added), or that nothing is conveyed by colour in a way a text assertion cannot see. Contrast is checked by hand: `styles.css` uses a single near-black text on white background pair (far above 4.5:1) and the quickstart has the owner confirm 4.5:1 with the browser's built-in contrast display in DevTools. |
+
+Unit tests cover the logic behind these facts: the count (10), the range label, the empty state and the rendered text for both states (FR-005, FR-006, FR-009). The phone-width and load-time checks exist only in the end-to-end test because they need a real browser.
 
 ## Deployment (GitHub Actions to GitHub Pages)
 

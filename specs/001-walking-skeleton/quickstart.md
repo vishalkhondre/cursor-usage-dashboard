@@ -23,7 +23,7 @@ Expected: the page titled "Cursor usage dashboard", the "Sample data" label, and
 ```bash
 npm run typecheck  # tsc --noEmit, no errors
 npm test           # Vitest unit tests: count, range label, dataset invariants, page text
-npm run test:e2e   # builds, serves the build with vite preview, runs the Playwright test (Chromium)
+npm run test:e2e   # builds, serves the build with vite preview, runs the Playwright test (Chromium, 360 px wide, throttled network)
 ```
 
 First time only, to get the browser: `npx playwright install --with-deps chromium`.
@@ -45,6 +45,8 @@ The output is deterministic; an unchanged generator produces no diff.
 2. Merge to `main`; the workflow `pages.yml` runs `build`, then `deploy`.
 3. Open the URL on the `deploy` job. Expected: the same page as locally, over HTTPS, without signing in, with working styles (a page with no styling means the base path is wrong).
 4. Open it on a phone or at 360 px width: no sideways scrolling.
+5. Reload with the browser's network panel open and cache disabled: the title, tile and `Sample data` label appear within 3 seconds (SC-001 on the real site; the automated test only checks a throttled local build).
+6. In the browser's DevTools, inspect the text and background colours and confirm contrast of at least 4.5:1 (the automated test does not check contrast).
 
 ## Where things are
 

@@ -79,9 +79,9 @@ Deliberately omitted: `email` (present in all three endpoints). The public repos
 ## 6. Test approach
 
 - Decision: Vitest in the node environment for `usage.ts` and for `App` rendered with `renderToString`; one Playwright test in Chromium.
-- Rationale: covers FR-005, FR-006, FR-009 and the dataset invariants without a DOM library; the browser test covers title, tile, label and phone-width layout in a real browser.
+- Rationale: covers FR-005, FR-006, FR-009 and the dataset invariants without a DOM library; the browser test covers title, tile, label, phone-width layout and load time in a real browser. The throttling uses Playwright's `newCDPSession` (Chromium only, which is the only browser in this plan), so no performance or accessibility package is added. Alternatives rejected: Lighthouse and `@axe-core/playwright` (new dependencies; the constitution's Ponytail rule and the owner's instruction say none for this feature).
 - Alternatives: jsdom plus Testing Library (rejected, two more dependencies for one static component); Playwright component testing (rejected, experimental and heavier).
-- Gap noted: FR-009's "cannot be loaded" case. The dataset is a static import, so a load failure at runtime is a build failure, not a page state. The runtime-reachable cases are an empty or missing `records` list, which `summarize()` reports as "empty" and the page renders as the message. If the dataset later becomes fetched (feature 4), the error path moves to the loader.
+- FR-009 (as amended by the owner on 2026-12-03): the dataset stays a bundled static import, so it cannot fail to load at runtime; a build problem is a build failure, not a page state. The only failure case in this feature is a dataset with no records, which `summarize()` reports as "empty" and the page renders as the message. A dataset that cannot be loaded applies once data comes from outside the bundle, in feature 4, whose plan must define that state.
 
 ## 7. Deployment workflow
 

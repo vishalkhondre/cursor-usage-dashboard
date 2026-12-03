@@ -30,7 +30,7 @@ In reading order:
 
 Nothing else: no chart, table, filter, import control, sign-in or link. FR-011
 
-## Content when the dataset has no records (status `empty`)
+## Content when the bundled dataset has no records (status `empty`)
 
 - The same heading and the same `Sample data` label.
 - The `Active users` region stays, but in place of the value and range it shows the message `No usage data to show.` The message is real text in the region. No `0`, no `users` unit, no date range. FR-009
@@ -40,7 +40,7 @@ Nothing else: no chart, table, filter, import control, sign-in or link. FR-011
 - All of the above is real text; no information is carried by colour, icon or image alone. FR-010
 - No horizontally scrolling content at 360 px viewport width. SC-005
 - No interactive controls in this feature, so there is nothing to reach by keyboard.
-- Text colour contrast at least 4.5:1 against the background.
+- Text colour contrast at least 4.5:1 against the background. Checked by hand (not by the automated test); see plan.md, Verification.
 
 ## What tests check against this contract
 
@@ -49,4 +49,4 @@ Nothing else: no chart, table, filter, import control, sign-in or link. FR-011
 | Unit: `summarize()` and `formatRange()` | value 10, label `1 Nov 2026 – 30 Nov 2026`, `empty` for no records |
 | Unit: `App` rendered to a string | the `ok` text above and the `empty` text above |
 | Unit: dataset invariants | the data-model invariants |
-| End to end (Chromium, built site) | tab title; one `h1`; one `Active users` region containing `10`, `users` and the range label; `Sample data` visible; no horizontal overflow at a 360 px wide viewport |
+| End to end (Chromium, built site, 360 px viewport, throttled network) | tab title; one `h1`; one `Active users` region containing `10`, `users` and the range label; `Sample data` visible; content visible within 3000 ms; no horizontal overflow and key elements inside 0 to 360 px; no interactive elements. What this does and does not prove is in plan.md, Verification. |
