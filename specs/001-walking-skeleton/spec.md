@@ -16,7 +16,8 @@
 - Q: Is "about 12" exactly 12 people? → A: Yes, exactly 12 people.
 - Q: Which fixed 30-day window, and in which format is it displayed? → A: 1 Nov 2026 to 30 Nov 2026 inclusive, displayed as "1 Nov 2026 – 30 Nov 2026".
 - Q: What makes a person "active"? → A: At least one request on at least one day in the range. Spend or other measures alone do not make a person active. The dataset may carry other measures for later features; their shape is decided in the plan stage.
-- Q: Keep the clear message when the dataset cannot be loaded (FR-009)? → A: Yes, keep FR-009.
+- Q: Keep the clear message when the dataset has a problem (FR-009)? → A: Yes, keep FR-009 (scope narrowed by the next bullet).
+- Q: Must this feature handle a dataset that cannot be loaded? → A: No. The dataset stays a bundled static file. In this feature the failure case is a dataset with no records. A dataset that cannot be loaded applies once data comes from outside the bundle, in feature 4 (CSV import).
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -41,7 +42,7 @@ A team lead opens the dashboard at its public address. The page is titled "Curso
 
 - A person has zero requests on some days and at least one request on other days: they count once.
 - A person has zero requests on every day: they are not counted, even if another measure (such as spend) is above zero.
-- The dataset cannot be read or is empty: the page shows a clear message in place of the tile value rather than a blank page or a misleading "0 users" (see FR-009).
+- The bundled dataset contains no records: the page shows a clear message in place of the tile value rather than a blank page or a misleading "0 users" (see FR-009). A dataset that cannot be loaded is out of scope here because the data ships inside the page; it applies from feature 4, when data comes from outside the bundle.
 - A narrow (phone-width) screen: title, tile, date range and "Sample data" label all stay readable without horizontal scrolling.
 
 ## Requirements *(mandatory)*
@@ -56,7 +57,7 @@ A team lead opens the dashboard at its public address. The page is titled "Curso
 - **FR-006**: The dataset's date range (first and last day, inclusive) MUST be shown next to the tile value, displayed exactly as "1 Nov 2026 – 30 Nov 2026" (en dash).
 - **FR-007**: A "Sample data" label MUST be visible on the page at load, near the tile, stating that the numbers are not real.
 - **FR-008**: The page MUST be reachable at a public URL without sign-in, and MUST show the same content to every visitor.
-- **FR-009**: If the dataset cannot be loaded or contains no records, the page MUST show a clear message instead of the tile value and MUST NOT show a count of zero as if it were real.
+- **FR-009**: If the bundled dataset contains no records, the page MUST show a clear message instead of the tile value and MUST NOT show a count of zero as if it were real. Handling a dataset that cannot be loaded is not part of this feature; it applies once data comes from outside the bundle (feature 4).
 - **FR-010**: The text of the title, tile label, value, unit, date range and "Sample data" label MUST be real text (readable by assistive technology and not conveyed by colour alone), and the page MUST remain readable at phone width, in line with the constitution's accessibility and clarity principle.
 - **FR-011**: The feature MUST NOT include charts, tables, filters, CSV import or sign-in.
 
