@@ -1,0 +1,4899 @@
+{
+  "people": [
+    {
+      "userId": 1001,
+      "name": "Sample user 01"
+    },
+    {
+      "userId": 1002,
+      "name": "Sample user 02"
+    },
+    {
+      "userId": 1003,
+      "name": "Sample user 03"
+    },
+    {
+      "userId": 1004,
+      "name": "Sample user 04"
+    },
+    {
+      "userId": 1005,
+      "name": "Sample user 05"
+    },
+    {
+      "userId": 1006,
+      "name": "Sample user 06"
+    },
+    {
+      "userId": 1007,
+      "name": "Sample user 07"
+    },
+    {
+      "userId": 1008,
+      "name": "Sample user 08"
+    },
+    {
+      "userId": 1009,
+      "name": "Sample user 09"
+    },
+    {
+      "userId": 1010,
+      "name": "Sample user 10"
+    },
+    {
+      "userId": 1011,
+      "name": "Sample user 11"
+    },
+    {
+      "userId": 1012,
+      "name": "Sample user 12"
+    }
+  ],
+  "records": [
+    {
+      "userId": 1001,
+      "day": "2026-11-01",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-02",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-03",
+      "requests": 23,
+      "chargedCents": 127.06,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 10,
+          "chargedCents": 29.84
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 13,
+          "chargedCents": 97.22
+        }
+      ]
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-04",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-05",
+      "requests": 27,
+      "chargedCents": 177.2,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 10,
+          "chargedCents": 50.93
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 17,
+          "chargedCents": 126.27
+        }
+      ]
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-06",
+      "requests": 31,
+      "chargedCents": 109.76,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 13,
+          "chargedCents": 73.42
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 18,
+          "chargedCents": 36.34
+        }
+      ]
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-07",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-08",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-09",
+      "requests": 14,
+      "chargedCents": 94.6,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 14,
+          "chargedCents": 94.6
+        }
+      ]
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-10",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-11",
+      "requests": 28,
+      "chargedCents": 157.92,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 20,
+          "chargedCents": 134.72
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 8,
+          "chargedCents": 23.2
+        }
+      ]
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-12",
+      "requests": 24,
+      "chargedCents": 102.12,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 7,
+          "chargedCents": 38.37
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 5,
+          "chargedCents": 18.64
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 12,
+          "chargedCents": 45.11
+        }
+      ]
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-13",
+      "requests": 16,
+      "chargedCents": 93.76,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 14,
+          "chargedCents": 81.75
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 2,
+          "chargedCents": 12.01
+        }
+      ]
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-14",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-15",
+      "requests": 26,
+      "chargedCents": 185.68,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 6,
+          "chargedCents": 35.24
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 20,
+          "chargedCents": 150.44
+        }
+      ]
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-16",
+      "requests": 15,
+      "chargedCents": 98.79,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 15,
+          "chargedCents": 98.79
+        }
+      ]
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-17",
+      "requests": 16,
+      "chargedCents": 103.18,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 3,
+          "chargedCents": 9.15
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 13,
+          "chargedCents": 94.03
+        }
+      ]
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-18",
+      "requests": 6,
+      "chargedCents": 44.91,
+      "models": [
+        {
+          "model": "sample-model-c",
+          "requests": 3,
+          "chargedCents": 21.25
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 3,
+          "chargedCents": 23.66
+        }
+      ]
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-19",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-20",
+      "requests": 41,
+      "chargedCents": 240.51,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 7,
+          "chargedCents": 38.12
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 8,
+          "chargedCents": 49.86
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 16,
+          "chargedCents": 125.82
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 10,
+          "chargedCents": 26.71
+        }
+      ]
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-21",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-22",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-23",
+      "requests": 35,
+      "chargedCents": 223.78,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 8,
+          "chargedCents": 42.91
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 9,
+          "chargedCents": 39.79
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 18,
+          "chargedCents": 141.08
+        }
+      ]
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-24",
+      "requests": 10,
+      "chargedCents": 71.08,
+      "models": [
+        {
+          "model": "sample-model-d",
+          "requests": 10,
+          "chargedCents": 71.08
+        }
+      ]
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-25",
+      "requests": 43,
+      "chargedCents": 142.38,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 3,
+          "chargedCents": 17.51
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 20,
+          "chargedCents": 45.17
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 20,
+          "chargedCents": 79.7
+        }
+      ]
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-26",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-27",
+      "requests": 38,
+      "chargedCents": 148.54,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 8,
+          "chargedCents": 22
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 11,
+          "chargedCents": 27.66
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 19,
+          "chargedCents": 98.88
+        }
+      ]
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-28",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-29",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1001,
+      "day": "2026-11-30",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-01",
+      "requests": 36,
+      "chargedCents": 174.86,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 3,
+          "chargedCents": 21.37
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 19,
+          "chargedCents": 111.07
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 14,
+          "chargedCents": 42.42
+        }
+      ]
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-02",
+      "requests": 19,
+      "chargedCents": 118.78,
+      "models": [
+        {
+          "model": "sample-model-c",
+          "requests": 17,
+          "chargedCents": 111.53
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 2,
+          "chargedCents": 7.25
+        }
+      ]
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-03",
+      "requests": 57,
+      "chargedCents": 248.07,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 16,
+          "chargedCents": 33.1
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 11,
+          "chargedCents": 55.03
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 15,
+          "chargedCents": 115.34
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 15,
+          "chargedCents": 44.6
+        }
+      ]
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-04",
+      "requests": 32,
+      "chargedCents": 127.16,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 16,
+          "chargedCents": 61.04
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 16,
+          "chargedCents": 66.12
+        }
+      ]
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-05",
+      "requests": 31,
+      "chargedCents": 133.31,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 3,
+          "chargedCents": 7.69
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 15,
+          "chargedCents": 34.57
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 13,
+          "chargedCents": 91.05
+        }
+      ]
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-06",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-07",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-08",
+      "requests": 2,
+      "chargedCents": 4.81,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 2,
+          "chargedCents": 4.81
+        }
+      ]
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-09",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-10",
+      "requests": 1,
+      "chargedCents": 3,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 1,
+          "chargedCents": 3
+        }
+      ]
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-11",
+      "requests": 55,
+      "chargedCents": 372.42,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 17,
+          "chargedCents": 134.66
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 18,
+          "chargedCents": 102.03
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 20,
+          "chargedCents": 135.73
+        }
+      ]
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-12",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-13",
+      "requests": 18,
+      "chargedCents": 78.52,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 12,
+          "chargedCents": 31.87
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 6,
+          "chargedCents": 46.65
+        }
+      ]
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-14",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-15",
+      "requests": 16,
+      "chargedCents": 63.09,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 10,
+          "chargedCents": 47.94
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 6,
+          "chargedCents": 15.15
+        }
+      ]
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-16",
+      "requests": 20,
+      "chargedCents": 96.6,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 6,
+          "chargedCents": 29.34
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 14,
+          "chargedCents": 67.26
+        }
+      ]
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-17",
+      "requests": 1,
+      "chargedCents": 3,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 1,
+          "chargedCents": 3
+        }
+      ]
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-18",
+      "requests": 20,
+      "chargedCents": 73.96,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 20,
+          "chargedCents": 73.96
+        }
+      ]
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-19",
+      "requests": 2,
+      "chargedCents": 14.81,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 2,
+          "chargedCents": 14.81
+        }
+      ]
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-20",
+      "requests": 44,
+      "chargedCents": 201.51,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 12,
+          "chargedCents": 72.16
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 12,
+          "chargedCents": 44.56
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 10,
+          "chargedCents": 36.34
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 10,
+          "chargedCents": 48.45
+        }
+      ]
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-21",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-22",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-23",
+      "requests": 27,
+      "chargedCents": 174.6,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 19,
+          "chargedCents": 118.18
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 8,
+          "chargedCents": 56.42
+        }
+      ]
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-24",
+      "requests": 22,
+      "chargedCents": 87.56,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 18,
+          "chargedCents": 76.08
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 4,
+          "chargedCents": 11.48
+        }
+      ]
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-25",
+      "requests": 31,
+      "chargedCents": 195.63,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 11,
+          "chargedCents": 79.11
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 13,
+          "chargedCents": 82.77
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 7,
+          "chargedCents": 33.75
+        }
+      ]
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-26",
+      "requests": 23,
+      "chargedCents": 89.11,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 5,
+          "chargedCents": 18.61
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 18,
+          "chargedCents": 70.5
+        }
+      ]
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-27",
+      "requests": 43,
+      "chargedCents": 288.59,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 12,
+          "chargedCents": 87.36
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 20,
+          "chargedCents": 144.48
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 11,
+          "chargedCents": 56.75
+        }
+      ]
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-28",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-29",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1002,
+      "day": "2026-11-30",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-01",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-02",
+      "requests": 18,
+      "chargedCents": 63.49,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 11,
+          "chargedCents": 36.03
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 7,
+          "chargedCents": 27.46
+        }
+      ]
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-03",
+      "requests": 28,
+      "chargedCents": 180.03,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 13,
+          "chargedCents": 102.76
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 15,
+          "chargedCents": 77.27
+        }
+      ]
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-04",
+      "requests": 19,
+      "chargedCents": 106.77,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 19,
+          "chargedCents": 106.77
+        }
+      ]
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-05",
+      "requests": 1,
+      "chargedCents": 3,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 1,
+          "chargedCents": 3
+        }
+      ]
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-06",
+      "requests": 41,
+      "chargedCents": 203.49,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 19,
+          "chargedCents": 59.13
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 12,
+          "chargedCents": 66.49
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 10,
+          "chargedCents": 77.87
+        }
+      ]
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-07",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-08",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-09",
+      "requests": 30,
+      "chargedCents": 135.55,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 10,
+          "chargedCents": 22.33
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 9,
+          "chargedCents": 67.94
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 11,
+          "chargedCents": 45.28
+        }
+      ]
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-10",
+      "requests": 15,
+      "chargedCents": 59.16,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 9,
+          "chargedCents": 31.73
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 6,
+          "chargedCents": 27.43
+        }
+      ]
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-11",
+      "requests": 5,
+      "chargedCents": 34.86,
+      "models": [
+        {
+          "model": "sample-model-c",
+          "requests": 5,
+          "chargedCents": 34.86
+        }
+      ]
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-12",
+      "requests": 32,
+      "chargedCents": 117.84,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 19,
+          "chargedCents": 50.52
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 13,
+          "chargedCents": 67.32
+        }
+      ]
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-13",
+      "requests": 21,
+      "chargedCents": 99.59,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 10,
+          "chargedCents": 57.95
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 11,
+          "chargedCents": 41.64
+        }
+      ]
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-14",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-15",
+      "requests": 41,
+      "chargedCents": 195.62,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 9,
+          "chargedCents": 41.14
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 16,
+          "chargedCents": 60.68
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 7,
+          "chargedCents": 23.13
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 9,
+          "chargedCents": 70.67
+        }
+      ]
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-16",
+      "requests": 13,
+      "chargedCents": 62.24,
+      "models": [
+        {
+          "model": "sample-model-c",
+          "requests": 13,
+          "chargedCents": 62.24
+        }
+      ]
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-17",
+      "requests": 4,
+      "chargedCents": 22.11,
+      "models": [
+        {
+          "model": "sample-model-c",
+          "requests": 3,
+          "chargedCents": 19.92
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 1,
+          "chargedCents": 2.19
+        }
+      ]
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-18",
+      "requests": 30,
+      "chargedCents": 155.53,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 14,
+          "chargedCents": 43.29
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 6,
+          "chargedCents": 47.51
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 10,
+          "chargedCents": 64.73
+        }
+      ]
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-19",
+      "requests": 14,
+      "chargedCents": 45.32,
+      "models": [
+        {
+          "model": "sample-model-c",
+          "requests": 14,
+          "chargedCents": 45.32
+        }
+      ]
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-20",
+      "requests": 25,
+      "chargedCents": 128.55,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 13,
+          "chargedCents": 52.65
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 12,
+          "chargedCents": 75.9
+        }
+      ]
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-21",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-22",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-23",
+      "requests": 34,
+      "chargedCents": 193.66,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 4,
+          "chargedCents": 11.89
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 12,
+          "chargedCents": 53.83
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 18,
+          "chargedCents": 127.94
+        }
+      ]
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-24",
+      "requests": 40,
+      "chargedCents": 243.86,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 20,
+          "chargedCents": 156.89
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 4,
+          "chargedCents": 12.12
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 6,
+          "chargedCents": 15.89
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 10,
+          "chargedCents": 58.96
+        }
+      ]
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-25",
+      "requests": 25,
+      "chargedCents": 150.3,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 6,
+          "chargedCents": 26.35
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 16,
+          "chargedCents": 100.07
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 3,
+          "chargedCents": 23.88
+        }
+      ]
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-26",
+      "requests": 36,
+      "chargedCents": 118.23,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 17,
+          "chargedCents": 50.6
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 19,
+          "chargedCents": 67.63
+        }
+      ]
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-27",
+      "requests": 16,
+      "chargedCents": 86.47,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 10,
+          "chargedCents": 63.03
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 6,
+          "chargedCents": 23.44
+        }
+      ]
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-28",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-29",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1003,
+      "day": "2026-11-30",
+      "requests": 23,
+      "chargedCents": 134.68,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 8,
+          "chargedCents": 42.7
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 15,
+          "chargedCents": 91.98
+        }
+      ]
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-01",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-02",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-03",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-04",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-05",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-06",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-07",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-08",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-09",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-10",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-11",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-12",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-13",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-14",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-15",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-16",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-17",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-18",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-19",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-20",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-21",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-22",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-23",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-24",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-25",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-26",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-27",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-28",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-29",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1004,
+      "day": "2026-11-30",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-01",
+      "requests": 2,
+      "chargedCents": 9.93,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 1,
+          "chargedCents": 4.95
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 1,
+          "chargedCents": 4.98
+        }
+      ]
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-02",
+      "requests": 53,
+      "chargedCents": 286.7,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 19,
+          "chargedCents": 119.29
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 8,
+          "chargedCents": 32.76
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 17,
+          "chargedCents": 116.18
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 9,
+          "chargedCents": 18.47
+        }
+      ]
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-03",
+      "requests": 26,
+      "chargedCents": 113.1,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 9,
+          "chargedCents": 29.99
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 17,
+          "chargedCents": 83.11
+        }
+      ]
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-04",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-05",
+      "requests": 1,
+      "chargedCents": 3,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 1,
+          "chargedCents": 3
+        }
+      ]
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-06",
+      "requests": 37,
+      "chargedCents": 174.27,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 5,
+          "chargedCents": 20.01
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 14,
+          "chargedCents": 68.34
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 18,
+          "chargedCents": 85.92
+        }
+      ]
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-07",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-08",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-09",
+      "requests": 9,
+      "chargedCents": 20.36,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 9,
+          "chargedCents": 20.36
+        }
+      ]
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-10",
+      "requests": 20,
+      "chargedCents": 63.88,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 17,
+          "chargedCents": 40.69
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 3,
+          "chargedCents": 23.19
+        }
+      ]
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-11",
+      "requests": 11,
+      "chargedCents": 85.08,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 11,
+          "chargedCents": 85.08
+        }
+      ]
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-12",
+      "requests": 28,
+      "chargedCents": 195.35,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 17,
+          "chargedCents": 111.2
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 11,
+          "chargedCents": 84.15
+        }
+      ]
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-13",
+      "requests": 18,
+      "chargedCents": 64.75,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 2,
+          "chargedCents": 9.38
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 9,
+          "chargedCents": 41.12
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 7,
+          "chargedCents": 14.25
+        }
+      ]
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-14",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-15",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-16",
+      "requests": 31,
+      "chargedCents": 143.42,
+      "models": [
+        {
+          "model": "sample-model-c",
+          "requests": 13,
+          "chargedCents": 35.1
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 18,
+          "chargedCents": 108.32
+        }
+      ]
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-17",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-18",
+      "requests": 44,
+      "chargedCents": 202.72,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 19,
+          "chargedCents": 133.59
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 6,
+          "chargedCents": 27.57
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 19,
+          "chargedCents": 41.56
+        }
+      ]
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-19",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-20",
+      "requests": 54,
+      "chargedCents": 199.39,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 5,
+          "chargedCents": 32.5
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 20,
+          "chargedCents": 77.14
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 10,
+          "chargedCents": 26.09
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 19,
+          "chargedCents": 63.66
+        }
+      ]
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-21",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-22",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-23",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-24",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-25",
+      "requests": 33,
+      "chargedCents": 220.73,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 18,
+          "chargedCents": 141.08
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 2,
+          "chargedCents": 8.57
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 13,
+          "chargedCents": 71.08
+        }
+      ]
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-26",
+      "requests": 40,
+      "chargedCents": 223.86,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 15,
+          "chargedCents": 119.11
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 14,
+          "chargedCents": 44.11
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 11,
+          "chargedCents": 60.64
+        }
+      ]
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-27",
+      "requests": 32,
+      "chargedCents": 160.06,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 14,
+          "chargedCents": 55.34
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 6,
+          "chargedCents": 24.67
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 12,
+          "chargedCents": 80.05
+        }
+      ]
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-28",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-29",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1005,
+      "day": "2026-11-30",
+      "requests": 24,
+      "chargedCents": 161.54,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 4,
+          "chargedCents": 14.31
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 20,
+          "chargedCents": 147.23
+        }
+      ]
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-01",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-02",
+      "requests": 26,
+      "chargedCents": 125.22,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 8,
+          "chargedCents": 22.08
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 14,
+          "chargedCents": 75.32
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 4,
+          "chargedCents": 27.82
+        }
+      ]
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-03",
+      "requests": 16,
+      "chargedCents": 45.97,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 14,
+          "chargedCents": 30.25
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 2,
+          "chargedCents": 15.72
+        }
+      ]
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-04",
+      "requests": 24,
+      "chargedCents": 93.61,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 10,
+          "chargedCents": 28.7
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 6,
+          "chargedCents": 33.56
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 8,
+          "chargedCents": 31.35
+        }
+      ]
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-05",
+      "requests": 31,
+      "chargedCents": 157.18,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 1,
+          "chargedCents": 5.25
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 11,
+          "chargedCents": 28.24
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 11,
+          "chargedCents": 81.86
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 8,
+          "chargedCents": 41.83
+        }
+      ]
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-06",
+      "requests": 17,
+      "chargedCents": 88.73,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 10,
+          "chargedCents": 72.12
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 7,
+          "chargedCents": 16.61
+        }
+      ]
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-07",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-08",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-09",
+      "requests": 5,
+      "chargedCents": 32.63,
+      "models": [
+        {
+          "model": "sample-model-c",
+          "requests": 5,
+          "chargedCents": 32.63
+        }
+      ]
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-10",
+      "requests": 24,
+      "chargedCents": 188.26,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 8,
+          "chargedCents": 62.73
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 16,
+          "chargedCents": 125.53
+        }
+      ]
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-11",
+      "requests": 24,
+      "chargedCents": 118.05,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 20,
+          "chargedCents": 94.23
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 4,
+          "chargedCents": 23.82
+        }
+      ]
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-12",
+      "requests": 32,
+      "chargedCents": 157.37,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 12,
+          "chargedCents": 95.7
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 2,
+          "chargedCents": 5.4
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 18,
+          "chargedCents": 56.27
+        }
+      ]
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-13",
+      "requests": 31,
+      "chargedCents": 164.67,
+      "models": [
+        {
+          "model": "sample-model-c",
+          "requests": 17,
+          "chargedCents": 97.77
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 14,
+          "chargedCents": 66.9
+        }
+      ]
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-14",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-15",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-16",
+      "requests": 40,
+      "chargedCents": 149.21,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 16,
+          "chargedCents": 72.1
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 7,
+          "chargedCents": 37.05
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 17,
+          "chargedCents": 40.06
+        }
+      ]
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-17",
+      "requests": 28,
+      "chargedCents": 153.88,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 18,
+          "chargedCents": 78.58
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 10,
+          "chargedCents": 75.3
+        }
+      ]
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-18",
+      "requests": 33,
+      "chargedCents": 124.25,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 13,
+          "chargedCents": 76.79
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 17,
+          "chargedCents": 38.45
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 3,
+          "chargedCents": 9.01
+        }
+      ]
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-19",
+      "requests": 26,
+      "chargedCents": 127.17,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 10,
+          "chargedCents": 61.32
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 16,
+          "chargedCents": 65.85
+        }
+      ]
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-20",
+      "requests": 22,
+      "chargedCents": 164.76,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 17,
+          "chargedCents": 127.36
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 5,
+          "chargedCents": 37.4
+        }
+      ]
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-21",
+      "requests": 31,
+      "chargedCents": 135.8,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 8,
+          "chargedCents": 34.26
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 3,
+          "chargedCents": 9.58
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 20,
+          "chargedCents": 91.96
+        }
+      ]
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-22",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-23",
+      "requests": 1,
+      "chargedCents": 3,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 1,
+          "chargedCents": 3
+        }
+      ]
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-24",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-25",
+      "requests": 1,
+      "chargedCents": 6.02,
+      "models": [
+        {
+          "model": "sample-model-c",
+          "requests": 1,
+          "chargedCents": 6.02
+        }
+      ]
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-26",
+      "requests": 47,
+      "chargedCents": 230.3,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 17,
+          "chargedCents": 71.36
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 10,
+          "chargedCents": 60.72
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 20,
+          "chargedCents": 98.22
+        }
+      ]
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-27",
+      "requests": 16,
+      "chargedCents": 80,
+      "models": [
+        {
+          "model": "sample-model-c",
+          "requests": 12,
+          "chargedCents": 53.82
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 4,
+          "chargedCents": 26.18
+        }
+      ]
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-28",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-29",
+      "requests": 27,
+      "chargedCents": 172.15,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 14,
+          "chargedCents": 95.52
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 13,
+          "chargedCents": 76.63
+        }
+      ]
+    },
+    {
+      "userId": 1006,
+      "day": "2026-11-30",
+      "requests": 37,
+      "chargedCents": 175.87,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 11,
+          "chargedCents": 66.85
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 15,
+          "chargedCents": 44.11
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 1,
+          "chargedCents": 2.13
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 10,
+          "chargedCents": 62.78
+        }
+      ]
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-01",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-02",
+      "requests": 16,
+      "chargedCents": 66.6,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 3,
+          "chargedCents": 16.88
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 4,
+          "chargedCents": 13.11
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 9,
+          "chargedCents": 36.61
+        }
+      ]
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-03",
+      "requests": 50,
+      "chargedCents": 266.4,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 14,
+          "chargedCents": 70.78
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 19,
+          "chargedCents": 121.49
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 17,
+          "chargedCents": 74.13
+        }
+      ]
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-04",
+      "requests": 25,
+      "chargedCents": 66.95,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 7,
+          "chargedCents": 26.38
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 18,
+          "chargedCents": 40.57
+        }
+      ]
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-05",
+      "requests": 26,
+      "chargedCents": 176.46,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 13,
+          "chargedCents": 72.88
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 13,
+          "chargedCents": 103.58
+        }
+      ]
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-06",
+      "requests": 25,
+      "chargedCents": 173.95,
+      "models": [
+        {
+          "model": "sample-model-c",
+          "requests": 11,
+          "chargedCents": 86.46
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 14,
+          "chargedCents": 87.49
+        }
+      ]
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-07",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-08",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-09",
+      "requests": 29,
+      "chargedCents": 144.34,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 4,
+          "chargedCents": 19.08
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 8,
+          "chargedCents": 53.46
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 17,
+          "chargedCents": 71.8
+        }
+      ]
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-10",
+      "requests": 23,
+      "chargedCents": 123.83,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 20,
+          "chargedCents": 110.66
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 3,
+          "chargedCents": 13.17
+        }
+      ]
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-11",
+      "requests": 7,
+      "chargedCents": 20.57,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 7,
+          "chargedCents": 20.57
+        }
+      ]
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-12",
+      "requests": 52,
+      "chargedCents": 278.94,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 1,
+          "chargedCents": 3.58
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 18,
+          "chargedCents": 66.25
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 20,
+          "chargedCents": 135.99
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 13,
+          "chargedCents": 73.12
+        }
+      ]
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-13",
+      "requests": 51,
+      "chargedCents": 186.35,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 6,
+          "chargedCents": 33.12
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 7,
+          "chargedCents": 14.71
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 18,
+          "chargedCents": 58.11
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 20,
+          "chargedCents": 80.41
+        }
+      ]
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-14",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-15",
+      "requests": 12,
+      "chargedCents": 36.03,
+      "models": [
+        {
+          "model": "sample-model-c",
+          "requests": 12,
+          "chargedCents": 36.03
+        }
+      ]
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-16",
+      "requests": 28,
+      "chargedCents": 134.38,
+      "models": [
+        {
+          "model": "sample-model-c",
+          "requests": 13,
+          "chargedCents": 53.94
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 15,
+          "chargedCents": 80.44
+        }
+      ]
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-17",
+      "requests": 7,
+      "chargedCents": 44.41,
+      "models": [
+        {
+          "model": "sample-model-c",
+          "requests": 7,
+          "chargedCents": 44.41
+        }
+      ]
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-18",
+      "requests": 20,
+      "chargedCents": 131.58,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 3,
+          "chargedCents": 6.82
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 17,
+          "chargedCents": 124.76
+        }
+      ]
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-19",
+      "requests": 1,
+      "chargedCents": 3,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 1,
+          "chargedCents": 3
+        }
+      ]
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-20",
+      "requests": 37,
+      "chargedCents": 188.82,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 18,
+          "chargedCents": 82.12
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 6,
+          "chargedCents": 33.69
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 8,
+          "chargedCents": 57.6
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 5,
+          "chargedCents": 15.41
+        }
+      ]
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-21",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-22",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-23",
+      "requests": 32,
+      "chargedCents": 128.33,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 16,
+          "chargedCents": 71.93
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 16,
+          "chargedCents": 56.4
+        }
+      ]
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-24",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-25",
+      "requests": 1,
+      "chargedCents": 3,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 1,
+          "chargedCents": 3
+        }
+      ]
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-26",
+      "requests": 16,
+      "chargedCents": 95.49,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 10,
+          "chargedCents": 56.4
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 6,
+          "chargedCents": 39.09
+        }
+      ]
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-27",
+      "requests": 6,
+      "chargedCents": 19.78,
+      "models": [
+        {
+          "model": "sample-model-c",
+          "requests": 6,
+          "chargedCents": 19.78
+        }
+      ]
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-28",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-29",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1007,
+      "day": "2026-11-30",
+      "requests": 17,
+      "chargedCents": 45.29,
+      "models": [
+        {
+          "model": "sample-model-d",
+          "requests": 17,
+          "chargedCents": 45.29
+        }
+      ]
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-01",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-02",
+      "requests": 35,
+      "chargedCents": 167.2,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 6,
+          "chargedCents": 13.22
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 11,
+          "chargedCents": 67.46
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 6,
+          "chargedCents": 16.79
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 12,
+          "chargedCents": 69.73
+        }
+      ]
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-03",
+      "requests": 1,
+      "chargedCents": 3,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 1,
+          "chargedCents": 3
+        }
+      ]
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-04",
+      "requests": 21,
+      "chargedCents": 54.36,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 12,
+          "chargedCents": 27.4
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 9,
+          "chargedCents": 26.96
+        }
+      ]
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-05",
+      "requests": 1,
+      "chargedCents": 3,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 1,
+          "chargedCents": 3
+        }
+      ]
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-06",
+      "requests": 19,
+      "chargedCents": 93.78,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 19,
+          "chargedCents": 93.78
+        }
+      ]
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-07",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-08",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-09",
+      "requests": 1,
+      "chargedCents": 3,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 1,
+          "chargedCents": 3
+        }
+      ]
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-10",
+      "requests": 23,
+      "chargedCents": 74.39,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 15,
+          "chargedCents": 40.74
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 5,
+          "chargedCents": 15.95
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 3,
+          "chargedCents": 17.7
+        }
+      ]
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-11",
+      "requests": 29,
+      "chargedCents": 124.32,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 20,
+          "chargedCents": 55.39
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 9,
+          "chargedCents": 68.93
+        }
+      ]
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-12",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-13",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-14",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-15",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-16",
+      "requests": 30,
+      "chargedCents": 82.71,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 20,
+          "chargedCents": 54.48
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 9,
+          "chargedCents": 25.01
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 1,
+          "chargedCents": 3.22
+        }
+      ]
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-17",
+      "requests": 15,
+      "chargedCents": 62.43,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 14,
+          "chargedCents": 57.37
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 1,
+          "chargedCents": 5.06
+        }
+      ]
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-18",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-19",
+      "requests": 19,
+      "chargedCents": 93.06,
+      "models": [
+        {
+          "model": "sample-model-c",
+          "requests": 9,
+          "chargedCents": 61.59
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 10,
+          "chargedCents": 31.47
+        }
+      ]
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-20",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-21",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-22",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-23",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-24",
+      "requests": 28,
+      "chargedCents": 189.54,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 9,
+          "chargedCents": 71.56
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 3,
+          "chargedCents": 9.99
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 16,
+          "chargedCents": 107.99
+        }
+      ]
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-25",
+      "requests": 20,
+      "chargedCents": 90.78,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 16,
+          "chargedCents": 60.64
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 4,
+          "chargedCents": 30.14
+        }
+      ]
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-26",
+      "requests": 23,
+      "chargedCents": 96.66,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 13,
+          "chargedCents": 57.87
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 2,
+          "chargedCents": 10.91
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 8,
+          "chargedCents": 27.88
+        }
+      ]
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-27",
+      "requests": 13,
+      "chargedCents": 61.46,
+      "models": [
+        {
+          "model": "sample-model-d",
+          "requests": 13,
+          "chargedCents": 61.46
+        }
+      ]
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-28",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-29",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1008,
+      "day": "2026-11-30",
+      "requests": 31,
+      "chargedCents": 122.07,
+      "models": [
+        {
+          "model": "sample-model-c",
+          "requests": 14,
+          "chargedCents": 50
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 17,
+          "chargedCents": 72.07
+        }
+      ]
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-01",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-02",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-03",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-04",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-05",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-06",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-07",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-08",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-09",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-10",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-11",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-12",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-13",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-14",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-15",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-16",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-17",
+      "requests": 0,
+      "chargedCents": 12.5,
+      "models": [
+        {
+          "model": "sample-model-c",
+          "requests": 0,
+          "chargedCents": 12.5
+        }
+      ]
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-18",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-19",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-20",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-21",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-22",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-23",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-24",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-25",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-26",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-27",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-28",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-29",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1009,
+      "day": "2026-11-30",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-01",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-02",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-03",
+      "requests": 23,
+      "chargedCents": 62.33,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 14,
+          "chargedCents": 32.18
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 9,
+          "chargedCents": 30.15
+        }
+      ]
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-04",
+      "requests": 10,
+      "chargedCents": 66.68,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 2,
+          "chargedCents": 10.93
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 2,
+          "chargedCents": 8.87
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 6,
+          "chargedCents": 46.88
+        }
+      ]
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-05",
+      "requests": 12,
+      "chargedCents": 94.14,
+      "models": [
+        {
+          "model": "sample-model-c",
+          "requests": 12,
+          "chargedCents": 94.14
+        }
+      ]
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-06",
+      "requests": 34,
+      "chargedCents": 102.77,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 19,
+          "chargedCents": 43.1
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 4,
+          "chargedCents": 19.57
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 11,
+          "chargedCents": 40.1
+        }
+      ]
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-07",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-08",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-09",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-10",
+      "requests": 10,
+      "chargedCents": 63.67,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 4,
+          "chargedCents": 29.65
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 3,
+          "chargedCents": 23.57
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 3,
+          "chargedCents": 10.45
+        }
+      ]
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-11",
+      "requests": 31,
+      "chargedCents": 211.08,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 17,
+          "chargedCents": 101.42
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 14,
+          "chargedCents": 109.66
+        }
+      ]
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-12",
+      "requests": 60,
+      "chargedCents": 277.68,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 16,
+          "chargedCents": 55.94
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 13,
+          "chargedCents": 100.09
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 15,
+          "chargedCents": 73.79
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 16,
+          "chargedCents": 47.86
+        }
+      ]
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-13",
+      "requests": 59,
+      "chargedCents": 430.36,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 18,
+          "chargedCents": 137.82
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 4,
+          "chargedCents": 15.06
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 20,
+          "chargedCents": 151.8
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 17,
+          "chargedCents": 125.68
+        }
+      ]
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-14",
+      "requests": 19,
+      "chargedCents": 68.29,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 19,
+          "chargedCents": 68.29
+        }
+      ]
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-15",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-16",
+      "requests": 9,
+      "chargedCents": 35.75,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 3,
+          "chargedCents": 14.2
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 6,
+          "chargedCents": 21.55
+        }
+      ]
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-17",
+      "requests": 24,
+      "chargedCents": 118.22,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 5,
+          "chargedCents": 25.81
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 9,
+          "chargedCents": 55.74
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 10,
+          "chargedCents": 36.67
+        }
+      ]
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-18",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-19",
+      "requests": 1,
+      "chargedCents": 3,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 1,
+          "chargedCents": 3
+        }
+      ]
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-20",
+      "requests": 21,
+      "chargedCents": 128.79,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 17,
+          "chargedCents": 101.37
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 4,
+          "chargedCents": 27.42
+        }
+      ]
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-21",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-22",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-23",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-24",
+      "requests": 36,
+      "chargedCents": 106.32,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 2,
+          "chargedCents": 8.05
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 16,
+          "chargedCents": 51
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 18,
+          "chargedCents": 47.27
+        }
+      ]
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-25",
+      "requests": 18,
+      "chargedCents": 81.41,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 7,
+          "chargedCents": 38.6
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 6,
+          "chargedCents": 32.46
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 5,
+          "chargedCents": 10.35
+        }
+      ]
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-26",
+      "requests": 36,
+      "chargedCents": 170.58,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 18,
+          "chargedCents": 125.7
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 18,
+          "chargedCents": 44.88
+        }
+      ]
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-27",
+      "requests": 15,
+      "chargedCents": 81.19,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 8,
+          "chargedCents": 50.22
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 7,
+          "chargedCents": 30.97
+        }
+      ]
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-28",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-29",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1010,
+      "day": "2026-11-30",
+      "requests": 15,
+      "chargedCents": 60.44,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 3,
+          "chargedCents": 14.42
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 4,
+          "chargedCents": 22.75
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 8,
+          "chargedCents": 23.27
+        }
+      ]
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-01",
+      "requests": 36,
+      "chargedCents": 219.79,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 18,
+          "chargedCents": 88.49
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 18,
+          "chargedCents": 131.3
+        }
+      ]
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-02",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-03",
+      "requests": 19,
+      "chargedCents": 111.13,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 19,
+          "chargedCents": 111.13
+        }
+      ]
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-04",
+      "requests": 19,
+      "chargedCents": 94.73,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 5,
+          "chargedCents": 16.02
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 10,
+          "chargedCents": 68.81
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 4,
+          "chargedCents": 9.9
+        }
+      ]
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-05",
+      "requests": 1,
+      "chargedCents": 3,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 1,
+          "chargedCents": 3
+        }
+      ]
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-06",
+      "requests": 37,
+      "chargedCents": 181.01,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 6,
+          "chargedCents": 37.18
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 13,
+          "chargedCents": 46.89
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 18,
+          "chargedCents": 96.94
+        }
+      ]
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-07",
+      "requests": 19,
+      "chargedCents": 54.81,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 3,
+          "chargedCents": 12.48
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 10,
+          "chargedCents": 20.74
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 6,
+          "chargedCents": 21.59
+        }
+      ]
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-08",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-09",
+      "requests": 30,
+      "chargedCents": 118.71,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 10,
+          "chargedCents": 20.76
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 7,
+          "chargedCents": 52.45
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 13,
+          "chargedCents": 45.5
+        }
+      ]
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-10",
+      "requests": 34,
+      "chargedCents": 134.96,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 17,
+          "chargedCents": 77.14
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 17,
+          "chargedCents": 57.82
+        }
+      ]
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-11",
+      "requests": 17,
+      "chargedCents": 127.38,
+      "models": [
+        {
+          "model": "sample-model-d",
+          "requests": 17,
+          "chargedCents": 127.38
+        }
+      ]
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-12",
+      "requests": 34,
+      "chargedCents": 196.35,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 16,
+          "chargedCents": 108.15
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 5,
+          "chargedCents": 37.26
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 13,
+          "chargedCents": 50.94
+        }
+      ]
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-13",
+      "requests": 33,
+      "chargedCents": 183.49,
+      "models": [
+        {
+          "model": "sample-model-c",
+          "requests": 18,
+          "chargedCents": 124.53
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 15,
+          "chargedCents": 58.96
+        }
+      ]
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-14",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-15",
+      "requests": 9,
+      "chargedCents": 58.72,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 9,
+          "chargedCents": 58.72
+        }
+      ]
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-16",
+      "requests": 22,
+      "chargedCents": 99,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 7,
+          "chargedCents": 25.98
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 15,
+          "chargedCents": 73.02
+        }
+      ]
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-17",
+      "requests": 23,
+      "chargedCents": 119.71,
+      "models": [
+        {
+          "model": "sample-model-c",
+          "requests": 5,
+          "chargedCents": 24.72
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 18,
+          "chargedCents": 94.99
+        }
+      ]
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-18",
+      "requests": 31,
+      "chargedCents": 131.51,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 12,
+          "chargedCents": 78.8
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 19,
+          "chargedCents": 52.71
+        }
+      ]
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-19",
+      "requests": 21,
+      "chargedCents": 97.88,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 6,
+          "chargedCents": 38.01
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 15,
+          "chargedCents": 59.87
+        }
+      ]
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-20",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-21",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-22",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-23",
+      "requests": 18,
+      "chargedCents": 61.61,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 13,
+          "chargedCents": 50.49
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 5,
+          "chargedCents": 11.12
+        }
+      ]
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-24",
+      "requests": 1,
+      "chargedCents": 3,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 1,
+          "chargedCents": 3
+        }
+      ]
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-25",
+      "requests": 42,
+      "chargedCents": 199.97,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 6,
+          "chargedCents": 18.28
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 20,
+          "chargedCents": 105.14
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 7,
+          "chargedCents": 48.63
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 9,
+          "chargedCents": 27.92
+        }
+      ]
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-26",
+      "requests": 23,
+      "chargedCents": 130.03,
+      "models": [
+        {
+          "model": "sample-model-c",
+          "requests": 6,
+          "chargedCents": 40.73
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 17,
+          "chargedCents": 89.3
+        }
+      ]
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-27",
+      "requests": 39,
+      "chargedCents": 183.18,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 10,
+          "chargedCents": 47.67
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 13,
+          "chargedCents": 84.57
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 16,
+          "chargedCents": 50.94
+        }
+      ]
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-28",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-29",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1011,
+      "day": "2026-11-30",
+      "requests": 10,
+      "chargedCents": 70.92,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 10,
+          "chargedCents": 70.92
+        }
+      ]
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-01",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-02",
+      "requests": 19,
+      "chargedCents": 145.27,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 18,
+          "chargedCents": 139.18
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 1,
+          "chargedCents": 6.09
+        }
+      ]
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-03",
+      "requests": 20,
+      "chargedCents": 97.84,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 20,
+          "chargedCents": 97.84
+        }
+      ]
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-04",
+      "requests": 1,
+      "chargedCents": 3,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 1,
+          "chargedCents": 3
+        }
+      ]
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-05",
+      "requests": 16,
+      "chargedCents": 75.94,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 16,
+          "chargedCents": 75.94
+        }
+      ]
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-06",
+      "requests": 15,
+      "chargedCents": 110.76,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 15,
+          "chargedCents": 110.76
+        }
+      ]
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-07",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-08",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-09",
+      "requests": 5,
+      "chargedCents": 39.57,
+      "models": [
+        {
+          "model": "sample-model-d",
+          "requests": 5,
+          "chargedCents": 39.57
+        }
+      ]
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-10",
+      "requests": 1,
+      "chargedCents": 3,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 1,
+          "chargedCents": 3
+        }
+      ]
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-11",
+      "requests": 40,
+      "chargedCents": 213.49,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 4,
+          "chargedCents": 12.72
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 18,
+          "chargedCents": 69.79
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 18,
+          "chargedCents": 130.98
+        }
+      ]
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-12",
+      "requests": 42,
+      "chargedCents": 203.11,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 18,
+          "chargedCents": 54.75
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 11,
+          "chargedCents": 45.97
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 13,
+          "chargedCents": 102.39
+        }
+      ]
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-13",
+      "requests": 8,
+      "chargedCents": 47.02,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 8,
+          "chargedCents": 47.02
+        }
+      ]
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-14",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-15",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-16",
+      "requests": 12,
+      "chargedCents": 52.9,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 1,
+          "chargedCents": 7.99
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 6,
+          "chargedCents": 16.39
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 5,
+          "chargedCents": 28.52
+        }
+      ]
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-17",
+      "requests": 5,
+      "chargedCents": 29.14,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 5,
+          "chargedCents": 29.14
+        }
+      ]
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-18",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-19",
+      "requests": 34,
+      "chargedCents": 172.35,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 13,
+          "chargedCents": 28.25
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 1,
+          "chargedCents": 3.86
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 20,
+          "chargedCents": 140.24
+        }
+      ]
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-20",
+      "requests": 9,
+      "chargedCents": 64.63,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 7,
+          "chargedCents": 52.51
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 2,
+          "chargedCents": 12.12
+        }
+      ]
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-21",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-22",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-23",
+      "requests": 45,
+      "chargedCents": 223.35,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 16,
+          "chargedCents": 108.1
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 11,
+          "chargedCents": 35.28
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 18,
+          "chargedCents": 79.97
+        }
+      ]
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-24",
+      "requests": 20,
+      "chargedCents": 106.02,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 14,
+          "chargedCents": 79.95
+        },
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 6,
+          "chargedCents": 26.07
+        }
+      ]
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-25",
+      "requests": 19,
+      "chargedCents": 136.91,
+      "models": [
+        {
+          "model": "sample-model-d",
+          "requests": 19,
+          "chargedCents": 136.91
+        }
+      ]
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-26",
+      "requests": 28,
+      "chargedCents": 135.79,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 10,
+          "chargedCents": 33.45
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 16,
+          "chargedCents": 91.3
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 2,
+          "chargedCents": 11.04
+        }
+      ]
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-27",
+      "requests": 32,
+      "chargedCents": 141.47,
+      "models": [
+        {
+          "model": "claude-4-sonnet-thinking",
+          "requests": 6,
+          "chargedCents": 13.88
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 10,
+          "chargedCents": 26.48
+        },
+        {
+          "model": "sample-model-d",
+          "requests": 16,
+          "chargedCents": 101.11
+        }
+      ]
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-28",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-29",
+      "requests": 0,
+      "chargedCents": 0,
+      "models": []
+    },
+    {
+      "userId": 1012,
+      "day": "2026-11-30",
+      "requests": 19,
+      "chargedCents": 133.08,
+      "models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "requests": 18,
+          "chargedCents": 126.03
+        },
+        {
+          "model": "sample-model-c",
+          "requests": 1,
+          "chargedCents": 7.05
+        }
+      ]
+    }
+  ]
+}
