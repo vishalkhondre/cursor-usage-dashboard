@@ -53,6 +53,11 @@ Vite, deployed to GitHub Pages by GitHub Actions. Dependencies MUST be kept mini
 new runtime or development dependency MUST be justified in the feature's `plan.md` before it
 is added. Complexity beyond what the current slice needs MUST NOT be introduced speculatively.
 
+Code changes MUST be the smallest change that fully satisfies the approved spec, plan and
+tasks, following the Ponytail rule in `.cursor/rules/ponytail.mdc`. The approved artifacts
+decide what is built; Ponytail only decides how little code builds it. This principle MUST NOT
+be used to drop or shrink an approved requirement or a required test.
+
 Rationale: a small, dependency-light codebase is easier to review, secure and keep working on
 static hosting.
 
