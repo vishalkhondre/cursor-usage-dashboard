@@ -32,5 +32,5 @@
 ## Notes
 
 - Self-reviewed by the authoring agent against the spec on 2026-12-03; no automated tooling checks these items.
-- No [NEEDS CLARIFICATION] markers were used. Four defaults are listed under "Open Questions for the Owner" in spec.md for the owner to confirm or change (clarify stage).
+- No [NEEDS CLARIFICATION] markers were used. The owner's answers to the four open questions and FR-009 were recorded under Clarifications in spec.md (session 2026-12-03) and applied to the requirements; re-validated, all items still pass (16/16).
 - The public URL is described as "public, no sign-in"; the hosting choice is left to the plan.
