@@ -18,8 +18,8 @@
 
 **Purpose**: Tooling, so that `npm ci`, `npm run typecheck`, `npm test` and `npm run build` exist and run.
 
-- [X] T001 Create `.nvmrc` containing `22` and `package.json` (`private`, `type: module`, `engines.node` `>=22.12.0`, scripts `dev` = `vite`, `build` = `vite build`, `preview` = `vite preview`, `typecheck` = `tsc --noEmit`, `test` = `vitest run`, `test:e2e` = `vite build && playwright test`). Install exactly these packages, no others: runtime `react`, `react-dom`; dev `vite`, `typescript`, `@types/react`, `@types/react-dom`, `vitest`, `@playwright/test` (caret ranges, latest majors per research.md section 1). Commit the resulting `package-lock.json`. Covers: FR-008 (enabler; static build and Node version per plan.md "Node version").
-- [X] T002 Create `tsconfig.json` (strict, `jsx` `react-jsx`, `moduleResolution` `bundler`, `resolveJsonModule`, `noEmit`, `types` `["vite/client"]`, `include` `src` and `vite.config.ts`, so `playwright.config.ts` and `e2e/` are not type-checked by it) and `vite.config.ts` (import `defineConfig` from `vitest/config`; `base: '/cursor-usage-dashboard/'`; `test.include` = `['src/**/*.test.{ts,tsx}']` so Vitest never picks up the Playwright spec). Do not read `process.env`; do not add `@types/node` or `@vitejs/plugin-react`. Covers: FR-008 (enabler; plan.md "Base path for the Pages URL").
+- [X] T001 Create `.nvmrc` containing `22` and `package.json` (`private`, `type: module`, `engines.node` `>=22.12.0`, scripts `dev` = `vite`, `build` = `vite build`, `preview` = `vite preview`, `typecheck` = `tsc --noEmit`, `test` = `vitest run`, `test:e2e` = `vite build && playwright test`). Install exactly these packages, no others: runtime `react`, `react-dom`; dev `vite`, `typescript`, `@types/react`, `@types/react-dom`, `vitest`, `@playwright/test`, and (added after the PR #5 review) `@types/node` (caret ranges, latest majors per research.md section 1). Commit the resulting `package-lock.json`. Covers: FR-008 (enabler; static build and Node version per plan.md "Node version").
+- [X] T002 Create `tsconfig.json` (strict, `jsx` `react-jsx`, `moduleResolution` `bundler`, `resolveJsonModule`, `noEmit`, `types` `["vite/client"]`, `include` `src`, `vite.config.ts`, `e2e` and `playwright.config.ts`; `types` is `["vite/client", "node"]`; amended after the Ponytail review of PR #5, see plan.md "Amendment at implement stage") and `vite.config.ts` (import `defineConfig` from `vitest/config`; `base: '/cursor-usage-dashboard/'`; `test.include` = `['src/**/*.test.{ts,tsx}']` so Vitest never picks up the Playwright spec). Do not add `@vitejs/plugin-react`. Covers: FR-008 (enabler; plan.md "Base path for the Pages URL").
 
 ---
 
@@ -132,5 +132,5 @@ Never merge or deploy from an agent; the owner merges and performs the Owner ste
 ## Notes
 
 - A task is done only when its stated command was run and its result observed. Do not report an unrun test as passing.
-- Do not add dependencies, a router, state library, UI kit, chart library, `@vitejs/plugin-react`, `@types/node`, jsdom or Testing Library. If a task seems to need one, stop and raise it.
+- Do not add dependencies, a router, state library, UI kit, chart library, `@vitejs/plugin-react`, jsdom or Testing Library. If a task seems to need one, stop and raise it.
 - Stop and ask if a task contradicts spec.md, plan.md, data-model.md or contracts/page-contract.md.

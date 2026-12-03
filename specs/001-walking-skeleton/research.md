@@ -14,10 +14,10 @@ All Technical Context unknowns are resolved below. Package versions and action v
 | `@types/react`, `@types/react-dom` | dev | Type declarations for React under strict TypeScript. | `any` typings; rejected, they hide mistakes in the one logic file. |
 | `vitest` | dev | Required by the constitution (unit tests). Reads `vite.config.ts`, so no second config. | None. |
 | `@playwright/test` | dev | Required by the constitution (one end-to-end test). | None. |
+| `@types/node` (22.x, to match the Node 22 runtime) | dev | Added at the implement stage on the owner's approval of Ponytail review finding 1 (PR #5). `playwright.config.ts` reads `process.env.CI`, so type-checking it needs Node's types. Type-checking `e2e/` and `playwright.config.ts` in `npm run typecheck` means mistakes in the test code fail the type check and CI instead of only showing up at run time. | Leaving the two files out of the type check (the original plan); rejected by the owner because a type error in the test or its config went unreported. |
 
 Deliberately not added:
 - `@vitejs/plugin-react`: only adds Fast Refresh and Babel options. A prototype on 2026-12-03 showed Vite 8 builds `.tsx` with `"jsx": "react-jsx"` in `tsconfig.json` and no plugin. Add it later only if hot reload is wanted; that would be its own justified change.
-- `@types/node`: only needed if `vite.config.ts` or `playwright.config.ts` reads `process.env`. The base path is a constant, so neither does. `playwright.config.ts` is excluded from the app's `tsconfig.json` (Playwright compiles it itself).
 - `jsdom` and `@testing-library/react`: the page is static, so rendering to a string with `react-dom/server` and asserting on the text is enough. Real browser behaviour is covered by the Playwright test.
 - Router, state library, UI kit, chart library, CSS framework, linter, formatter: not needed for one static tile; the owner excluded the first four for this feature explicitly.
 - A data-generation library (for example a fake-data package): the generator is about 60 lines with a seeded random function and avoids a dependency.

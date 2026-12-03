@@ -16,9 +16,9 @@ The dataset shape is decided here so features 2 to 4 reuse it unchanged: one rec
 
 **Primary Dependencies** (versions are the registry's latest on 2026-12-03; `package-lock.json` pins them):
 - Runtime: `react`, `react-dom` (19.x).
-- Development: `vite` (8.x), `typescript` (7.x), `@types/react`, `@types/react-dom`, `vitest` (5.x), `@playwright/test` (1.65.x).
+- Development: `vite` (8.x), `typescript` (7.x), `@types/react`, `@types/react-dom`, `vitest` (5.x), `@playwright/test` (1.65.x), `@types/node` (added at implement, see below).
 - Nothing else. Justification for every package and for what is deliberately left out is in [research.md](research.md) (Dependencies).
-- Not added in this feature: router, state library, UI kit, chart library, CSS framework, `@vitejs/plugin-react`, `@types/node`, jsdom or Testing Library.
+- Not added in this feature: router, state library, UI kit, chart library, CSS framework, `@vitejs/plugin-react`, jsdom or Testing Library.
 
 **Storage**: None. One bundled JSON file, `src/data/sample-usage.json`, imported at build time. Nothing is stored or uploaded.
 
@@ -34,6 +34,10 @@ The dataset shape is decided here so features 2 to 4 reuse it unchanged: one rec
 
 **Scale/Scope**: 12 people, 360 daily records (12 x 30), one page, one tile.
 
+### Amendment at implement stage: `@types/node` and the type-check scope
+
+The plan first excluded `@types/node` and kept `e2e/` and `playwright.config.ts` out of `npm run typecheck`. Ponytail review finding 1 on PR #5 showed the cost: a type error in the end-to-end test or its config was never reported, because Playwright strips types without checking them. The owner approved the change: `@types/node` is added as a development dependency (`playwright.config.ts` reads `process.env.CI`), `tsconfig.json` lists `node` in `types`, and `include` also covers `e2e` and `playwright.config.ts`. Justification is in [research.md](research.md) (Dependencies). Nothing else changes.
+
 ### Node version
 
 Node.js **22.12 or newer**, specified in three places: `.nvmrc` (`22`), `engines.node` in `package.json` (`>=22.12.0`), and CI via `actions/setup-node` with `node-version-file: .nvmrc`.
@@ -44,7 +48,7 @@ The constitution allows 20.19+ or 22.12+. This plan uses the narrower choice 22.
 
 GitHub Pages serves a project site at `https://<owner>.github.io/cursor-usage-dashboard/`, so built asset URLs must start with `/cursor-usage-dashboard/`.
 
-Decision: set it once, as a constant, in `vite.config.ts` (`base: '/cursor-usage-dashboard/'`). The dev server, `vite preview`, the Playwright test and the deployed site then all use the same path, so the end-to-end test exercises exactly the artifact that is published. No environment variable, no CLI flag and no `@types/node` are needed. If the repository is renamed or moved to a custom domain, that one line changes. Alternatives considered are in [research.md](research.md).
+Decision: set it once, as a constant, in `vite.config.ts` (`base: '/cursor-usage-dashboard/'`). The dev server, `vite preview`, the Playwright test and the deployed site then all use the same path, so the end-to-end test exercises exactly the artifact that is published. No environment variable and no CLI flag are needed for the base path. If the repository is renamed or moved to a custom domain, that one line changes. Alternatives considered are in [research.md](research.md).
 
 ## Constitution Check
 
@@ -56,7 +60,7 @@ Decision: set it once, as a constant, in `vite.config.ts` (`base: '/cursor-usage
 | II. Vertical slices reaching the deployed site | The slice is data to tile to deployed page; the workflow in this plan publishes it. | Pass |
 | III. Tests required and honestly reported | Vitest unit tests for the count, date-range formatting, dataset invariants and page rendering; one Playwright end-to-end test covering SC-001, SC-005 and the FR-010 checks that can be automated (see Verification, which also lists what is not proven); CI runs both. The PR for implementation must state which were run. | Pass |
 | IV. Public-repository safety | Dataset has no emails (field omitted on purpose), names are "Sample user NN", no real usage. Workflow uses only the built-in `GITHUB_TOKEN` with least-privilege permissions; no secrets. | Pass |
-| V. Simplicity | Stack as constitution; two runtime and six development dependencies, each justified; Ponytail applied (no plugin, no `@types/node`, no DOM test library, hardcoded base path). | Pass |
+| V. Simplicity | Stack as constitution; two runtime and seven development dependencies, each justified; Ponytail applied (no plugin, no DOM test library, hardcoded base path). | Pass |
 | VI. Accessibility and clarity | No charts in this feature. The value shows its unit ("users"), the tile states its date range, real text only, no colour-only meaning, no interactive controls. | Pass |
 
 Post-design re-check (after data-model, contracts, quickstart): still Pass. No deviations, so Complexity Tracking is empty.
