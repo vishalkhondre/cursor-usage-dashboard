@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: #111;
+  background: #fff;
+  overflow-wrap: anywhere;
+}
+
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.sample-label {
+  border: 2px solid #111;
+  padding: 0.5rem 0.75rem;
+}
+
+section {
+  border: 1px solid #111;
+  padding: 0.75rem 1rem;
+}
+
+section h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+section p {
+  margin: 0;
+}
+
+.value {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
