@@ -16,6 +16,14 @@ A small dashboard that shows how a team uses Cursor (now Grok Build): active use
 - Agents never merge pull requests and never deploy. The owner does both.
 - If a spec, plan or task is unclear or contradicts another artifact, stop and ask. Do not guess.
 
+## Ponytail: keep the code small
+
+- The always-on rule `.cursor/rules/ponytail.mdc` applies to every stage that writes code. If the rule did not load for you, read that file and follow it.
+- The approved spec, plan and tasks decide what gets built. Ponytail only decides how little code builds it. Never drop or shrink an approved requirement because of Ponytail. If a requirement looks unnecessary, say so and ask the owner.
+- This project's testing rules win over Ponytail's "one small test": unit tests for logic and one end-to-end test per feature.
+- Before asking the owner to review a pull request that contains code, run the `ponytail-review` skill on it and put its findings in the pull request description. It lists findings and changes no code.
+- Ponytail is by Dietrich Gebert and MIT licensed. Its licence is in `.cursor/ponytail-LICENSE.txt`.
+
 ## Guardrails: this repository is public
 
 - Synthetic data only. Never add real usage exports, real names, real email addresses or employer names to code, specs, tests, commit messages or pull requests.
