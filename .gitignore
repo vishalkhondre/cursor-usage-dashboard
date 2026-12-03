@@ -1,0 +1,19 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+
+# Local environment and secrets (never commit)
+.env
+.env.*
+!.env.example
+
+# Real usage exports stay on this machine only (public-repo guardrail)
+data/private/
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+*.log
